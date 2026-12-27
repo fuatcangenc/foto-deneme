@@ -2,6 +2,7 @@
 import Layout from "@/layouts/Layout.astro";
 import PageHero from "@/components/site/PageHero.astro";
 import SiteImage from "@/components/SiteImage.astro";
+import AboutShorts from "@/components/site/AboutShorts.astro";
 import { href, localePaths, siteText } from "@/lib/i18n";
 
 export const getStaticPaths = localePaths;
@@ -65,4 +66,6 @@ const about = t.about!;
     </ul>
   </div>
 </section>
+
+<AboutShorts locale={locale} />
 </Layout>

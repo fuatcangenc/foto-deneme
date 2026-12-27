@@ -1,0 +1,29 @@
+---
+import { Carousel, CarouselSlide } from "@/ui/carousel";
+import { siteText } from "@/lib/i18n";
+
+const { locale } = Astro.props;
+const t = await siteText(locale);
+const about = t.about!;
+const shorts = ["qdRUCDlVkRU", "h4ur2yqgVy8"];
+---
+
+<section class="shell mt-14">
+  <h2 class="text-[30px] leading-[1.15] lg:text-[40px] lg:leading-[48px]">{about.shortsTitle}</h2>
+  <Carousel controls class="mt-8" labelPrev={about.shortsPrev} labelNext={about.shortsNext}>
+    {
+      shorts.map((id, i) => (
+        <CarouselSlide class="w-[70vw] sm:w-[280px]">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${id}`}
+            title={`${about.shortsTitle} ${i + 1}`}
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="strict-origin-when-cross-origin"
+            class="aspect-[9/16] w-full rounded-[16px]"
+          />
+        </CarouselSlide>
+      ))
+    }
+  </Carousel>
+</section>

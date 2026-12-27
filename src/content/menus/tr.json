@@ -1,0 +1,438 @@
+{
+  "header": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Adresten Halı Alma ve Teslim",
+          "href": "/services/adresten-hali-alma-ve-teslim/"
+        },
+        {
+          "label": "Derin Toz ve Akar Temizliği",
+          "href": "/services/derin-toz-ve-akar-temizligi/"
+        },
+        {
+          "label": "Halı Kurutma ve Teslim",
+          "href": "/services/hali-kurutma-ve-teslim/"
+        },
+        {
+          "label": "Halıda Leke Çıkarma",
+          "href": "/services/halida-leke-cikarma/"
+        },
+        {
+          "label": "Yatak Yıkama",
+          "href": "/services/yatak-yikama/"
+        },
+        {
+          "label": "Halı Saklama ve Depolama",
+          "href": "/services/hali-saklama-ve-depolama/"
+        },
+        {
+          "label": "Kilim Yıkama",
+          "href": "/services/kilim-yikama/"
+        },
+        {
+          "label": "Halı Yıkama",
+          "href": "/services/hali-yikama/"
+        },
+        {
+          "label": "Koltuk Yıkama",
+          "href": "/services/koltuk-yikama/"
+        },
+        {
+          "label": "Halı ve Koltukta Koku Giderme",
+          "href": "/services/hali-ve-koltukta-koku-giderme/"
+        },
+        {
+          "label": "Halı Saçak ve Overlok",
+          "href": "/services/hali-sacak-ve-overlok/"
+        }
+      ]
+    },
+    {
+      "label": "Onarımlar ve Kurulumlar",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Adresten Halı Alma ve Teslim",
+          "href": "/services/adresten-hali-alma-ve-teslim/",
+          "children": [
+            {
+              "label": "Randevulu alma",
+              "href": "/services/adresten-hali-alma-ve-teslim/#randevulu-alma"
+            },
+            {
+              "label": "Kapıda teslim",
+              "href": "/services/adresten-hali-alma-ve-teslim/#kapida-teslim"
+            },
+            {
+              "label": "Ölçü ve kayıt",
+              "href": "/services/adresten-hali-alma-ve-teslim/#olcu-ve-kayit"
+            },
+            {
+              "label": "Poşetleme",
+              "href": "/services/adresten-hali-alma-ve-teslim/#posetleme"
+            },
+            {
+              "label": "Asansörle taşıma",
+              "href": "/services/adresten-hali-alma-ve-teslim/#asansorle-tasima"
+            },
+            {
+              "label": "Teslim günü",
+              "href": "/services/adresten-hali-alma-ve-teslim/#teslim-gunu"
+            }
+          ]
+        },
+        {
+          "label": "Derin Toz ve Akar Temizliği",
+          "href": "/services/derin-toz-ve-akar-temizligi/",
+          "children": [
+            {
+              "label": "Toz akarı temizliği",
+              "href": "/services/derin-toz-ve-akar-temizligi/#toz-akari-temizligi"
+            },
+            {
+              "label": "Alerjen azaltma",
+              "href": "/services/derin-toz-ve-akar-temizligi/#alerjen-azaltma"
+            },
+            {
+              "label": "Yatak derin temizlik",
+              "href": "/services/derin-toz-ve-akar-temizligi/#yatak-derin-temizlik"
+            },
+            {
+              "label": "Halı derin temizlik",
+              "href": "/services/derin-toz-ve-akar-temizligi/#hali-derin-temizlik"
+            },
+            {
+              "label": "Bebek yatağı",
+              "href": "/services/derin-toz-ve-akar-temizligi/#bebek-yatagi"
+            },
+            {
+              "label": "Sık yıkama planı",
+              "href": "/services/derin-toz-ve-akar-temizligi/#sik-yikama-plani"
+            }
+          ]
+        },
+        {
+          "label": "Halı Kurutma ve Teslim",
+          "href": "/services/hali-kurutma-ve-teslim/",
+          "children": [
+            {
+              "label": "Kontrollü kurutma",
+              "href": "/services/hali-kurutma-ve-teslim/#kontrollu-kurutma"
+            },
+            {
+              "label": "Nem ölçümü",
+              "href": "/services/hali-kurutma-ve-teslim/#nem-olcumu"
+            },
+            {
+              "label": "Hav açma",
+              "href": "/services/hali-kurutma-ve-teslim/#hav-acma"
+            },
+            {
+              "label": "Saçak tarama",
+              "href": "/services/hali-kurutma-ve-teslim/#sacak-tarama"
+            },
+            {
+              "label": "Paketleme",
+              "href": "/services/hali-kurutma-ve-teslim/#paketleme"
+            },
+            {
+              "label": "Teslim",
+              "href": "/services/hali-kurutma-ve-teslim/#teslim"
+            }
+          ]
+        },
+        {
+          "label": "Halıda Leke Çıkarma",
+          "href": "/services/halida-leke-cikarma/",
+          "children": [
+            {
+              "label": "Kahve ve çay",
+              "href": "/services/halida-leke-cikarma/#kahve-ve-cay"
+            },
+            {
+              "label": "Evcil hayvan idrarı",
+              "href": "/services/halida-leke-cikarma/#evcil-hayvan-idrari"
+            },
+            {
+              "label": "Yağ ve kozmetik",
+              "href": "/services/halida-leke-cikarma/#yag-ve-kozmetik"
+            },
+            {
+              "label": "Kan ve mürekkep",
+              "href": "/services/halida-leke-cikarma/#kan-ve-murekkep"
+            },
+            {
+              "label": "Küf ve rutubet",
+              "href": "/services/halida-leke-cikarma/#kuf-ve-rutubet"
+            },
+            {
+              "label": "Leke testi",
+              "href": "/services/halida-leke-cikarma/#leke-testi"
+            }
+          ]
+        },
+        {
+          "label": "Yatak Yıkama",
+          "href": "/services/yatak-yikama/",
+          "children": [
+            {
+              "label": "Yatak yüzeyi temizliği",
+              "href": "/services/yatak-yikama/#yatak-yuzeyi-temizligi"
+            },
+            {
+              "label": "Akar ve toz temizliği",
+              "href": "/services/yatak-yikama/#akar-ve-toz-temizligi"
+            },
+            {
+              "label": "Leke çıkarma",
+              "href": "/services/yatak-yikama/#leke-cikarma"
+            },
+            {
+              "label": "Koku giderme",
+              "href": "/services/yatak-yikama/#koku-giderme"
+            },
+            {
+              "label": "Çift kişilik yatak",
+              "href": "/services/yatak-yikama/#cift-kisilik-yatak"
+            },
+            {
+              "label": "Bebek yatağı",
+              "href": "/services/yatak-yikama/#bebek-yatagi"
+            }
+          ]
+        },
+        {
+          "label": "Halı Saklama ve Depolama",
+          "href": "/services/hali-saklama-ve-depolama/",
+          "children": [
+            {
+              "label": "Sezonluk saklama",
+              "href": "/services/hali-saklama-ve-depolama/#sezonluk-saklama"
+            },
+            {
+              "label": "Rulo paketleme",
+              "href": "/services/hali-saklama-ve-depolama/#rulo-paketleme"
+            },
+            {
+              "label": "Nem kontrollü depo",
+              "href": "/services/hali-saklama-ve-depolama/#nem-kontrollu-depo"
+            },
+            {
+              "label": "Etiketleme",
+              "href": "/services/hali-saklama-ve-depolama/#etiketleme"
+            },
+            {
+              "label": "Çıkışta yıkama",
+              "href": "/services/hali-saklama-ve-depolama/#cikista-yikama"
+            },
+            {
+              "label": "Kayıtlı teslim",
+              "href": "/services/hali-saklama-ve-depolama/#kayitli-teslim"
+            }
+          ]
+        },
+        {
+          "label": "Kilim Yıkama",
+          "href": "/services/kilim-yikama/",
+          "children": [
+            {
+              "label": "El dokuma kilim",
+              "href": "/services/kilim-yikama/#el-dokuma-kilim"
+            },
+            {
+              "label": "Yün ve pamuk kilim",
+              "href": "/services/kilim-yikama/#yun-ve-pamuk-kilim"
+            },
+            {
+              "label": "Saçak onarımı",
+              "href": "/services/kilim-yikama/#sacak-onarimi"
+            },
+            {
+              "label": "Leke çıkarma",
+              "href": "/services/kilim-yikama/#leke-cikarma"
+            },
+            {
+              "label": "Kontrollü kurutma",
+              "href": "/services/kilim-yikama/#kontrollu-kurutma"
+            },
+            {
+              "label": "Renk koruma",
+              "href": "/services/kilim-yikama/#renk-koruma"
+            }
+          ]
+        },
+        {
+          "label": "Halı Yıkama",
+          "href": "/services/hali-yikama/",
+          "children": [
+            {
+              "label": "Makine ile yıkama",
+              "href": "/services/hali-yikama/#makine-ile-yikama"
+            },
+            {
+              "label": "Leke çıkarma",
+              "href": "/services/hali-yikama/#leke-cikarma"
+            },
+            {
+              "label": "Toz alma",
+              "href": "/services/hali-yikama/#toz-alma"
+            },
+            {
+              "label": "Kontrollü kurutma",
+              "href": "/services/hali-yikama/#kontrollu-kurutma"
+            },
+            {
+              "label": "Adresten alma ve teslim",
+              "href": "/services/hali-yikama/#adresten-alma-ve-teslim"
+            },
+            {
+              "label": "Saçak ve overlok",
+              "href": "/services/hali-yikama/#sacak-ve-overlok"
+            }
+          ]
+        },
+        {
+          "label": "Koltuk Yıkama",
+          "href": "/services/koltuk-yikama/",
+          "children": [
+            {
+              "label": "Kumaş koltuk yıkama",
+              "href": "/services/koltuk-yikama/#kumas-koltuk-yikama"
+            },
+            {
+              "label": "Deri koltuk bakımı",
+              "href": "/services/koltuk-yikama/#deri-koltuk-bakimi"
+            },
+            {
+              "label": "Sünger ve iskelet kontrolü",
+              "href": "/services/koltuk-yikama/#sunger-ve-iskelet-kontrolu"
+            },
+            {
+              "label": "Leke çıkarma",
+              "href": "/services/koltuk-yikama/#leke-cikarma"
+            },
+            {
+              "label": "Yerinde yıkama",
+              "href": "/services/koltuk-yikama/#yerinde-yikama"
+            },
+            {
+              "label": "Koku giderme",
+              "href": "/services/koltuk-yikama/#koku-giderme"
+            }
+          ]
+        },
+        {
+          "label": "Halı ve Koltukta Koku Giderme",
+          "href": "/services/hali-ve-koltukta-koku-giderme/",
+          "children": [
+            {
+              "label": "Evcil hayvan kokusu",
+              "href": "/services/hali-ve-koltukta-koku-giderme/#evcil-hayvan-kokusu"
+            },
+            {
+              "label": "Sigara kokusu",
+              "href": "/services/hali-ve-koltukta-koku-giderme/#sigara-kokusu"
+            },
+            {
+              "label": "Küf kokusu",
+              "href": "/services/hali-ve-koltukta-koku-giderme/#kuf-kokusu"
+            },
+            {
+              "label": "Ter ve nem",
+              "href": "/services/hali-ve-koltukta-koku-giderme/#ter-ve-nem"
+            },
+            {
+              "label": "Koku kaynağı tespiti",
+              "href": "/services/hali-ve-koltukta-koku-giderme/#koku-kaynagi-tespiti"
+            },
+            {
+              "label": "Yıkama sonrası koku",
+              "href": "/services/hali-ve-koltukta-koku-giderme/#yikama-sonrasi-koku"
+            }
+          ]
+        },
+        {
+          "label": "Halı Saçak ve Overlok",
+          "href": "/services/hali-sacak-ve-overlok/",
+          "children": [
+            {
+              "label": "Saçak onarımı",
+              "href": "/services/hali-sacak-ve-overlok/#sacak-onarimi"
+            },
+            {
+              "label": "Overlok dikişi",
+              "href": "/services/hali-sacak-ve-overlok/#overlok-dikisi"
+            },
+            {
+              "label": "Kenar bakımı",
+              "href": "/services/hali-sacak-ve-overlok/#kenar-bakimi"
+            },
+            {
+              "label": "Yıpranan kenar",
+              "href": "/services/hali-sacak-ve-overlok/#yipranan-kenar"
+            },
+            {
+              "label": "Kesme ve düzeltme",
+              "href": "/services/hali-sacak-ve-overlok/#kesme-ve-duzeltme"
+            },
+            {
+              "label": "Elde onarım",
+              "href": "/services/hali-sacak-ve-overlok/#elde-onarim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Bize Ulaşın",
+          "href": "/contact/"
+        },
+        {
+          "label": "Hakkımızda",
+          "href": "/about/"
+        },
+        {
+          "label": "Haberler ve Güncellemeler",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "Tüm İşlemler",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/"
+    },
+    {
+      "label": "Hizmetlerimiz",
+      "href": "/services/"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/"
+    },
+    {
+      "label": "Haberler",
+      "href": "/blog/"
+    },
+    {
+      "label": "Bize Ulaşın",
+      "href": "/contact/"
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "Vale Halı Yıkama | Kadıköy'de Halı, Koltuk, Kilim ve Yatak Yıkama",
+    "description": "Kadıköy'de halı, koltuk, kilim ve yatak yıkama. Haftanın 7 günü randevu, kapıdan teslim.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "Haftanın 7 günü randevu",
+    "hours": "Pazartesi–Pazar açık"
+  },
+  "nav": {
+    "emergency": "Halı Yıkama",
+    "repairs": "Koltuk Yıkama",
+    "renovations": "Kilim Yıkama",
+    "landlords": "Yatak Yıkama",
+    "commercial": "Kadıköy",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm hizmetler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Halınızı evinizden alalım.",
+    "text": "Randevu için bizi arayın, günü siz seçin"
+  },
+  "actions": {
+    "call": "Bizi arayın",
+    "booking": "Randevu iste",
+    "viewServices": "Tüm hizmetlerimizi görün",
+    "readArticle": "Makaleyi oku",
+    "viewAllArticles": "Tüm yazıları görün",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya dön",
+    "sendRequest": "İstek gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "Vale Halı Yıkama.\nKadıköy için.",
+    "text": "Halı, koltuk, kilim ve yatak yıkama. Kadıköy'de kapınıza servis.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Hangi konuda yardım istiyorsunuz",
+    "formValue": "halı",
+    "formCta": "Randevu iste",
+    "features": [
+      {
+        "label": "Haftanın 7 günü"
+      },
+      {
+        "label": "Kadıköy'de yerinde servis"
+      },
+      {
+        "label": "Halı, koltuk, kilim, yatak"
+      },
+      {
+        "label": "Tüm hizmetler tek yerde"
+      }
+    ]
+  },
+  "services": {
+    "label": "HİZMETLERİMİZ",
+    "title": "Kadıköy'de halı ve döşeme yıkama",
+    "intro": "Halıdan koltuğa, kilimden yatağa; evinizdeki tüm tekstiller için tek ekip.",
+    "explore": "İncele",
+    "empty": "Aradığınız hizmeti bulamadınız mı?",
+    "emptyCta": "Tüm hizmetlerimizi görün",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Süreç nasıl işliyor?",
+    "bookTitle": "Randevu oluşturun",
+    "bookText": "Halınızın durumunu anlatın; size uygun gün ve saati birlikte belirleyelim."
+  },
+  "emergency": {
+    "title": "Halınız mı yıkanacak? Randevumuz açık\nhaftanın 7 günü",
+    "text": "Günü siz seçin, ekibimiz kapınıza gelsin. Şimdi arayın",
+    "textStrong": "aynı gün randevu oluşturun.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "Vale Halı Yıkama servis aracı Kadıköy sokağında"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşterilerimiz ne diyor...",
+    "intro": "Müşterilerimizin yorumlarını",
+    "introStrong": "burada paylaşacağız",
+    "introAfter": "çok yakında.",
+    "items": []
+  },
+  "stats": {
+    "title": "Rakamlar değil, işimiz konuşur...",
+    "items": [
+      {
+        "value": "7 gün",
+        "text": "Haftanın 7 günü randevu veriyoruz. Günü siz seçin.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "4",
+        "text": "Halı, koltuk, kilim ve yatak yıkama tek yerde.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "Kadıköy",
+        "text": "Kadıköy ve çevresinde yerinde hizmet.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Halı",
+        "note": "Yıkama"
+      },
+      {
+        "name": "Koltuk",
+        "note": "Yıkama"
+      },
+      {
+        "name": "Kilim",
+        "note": "Yıkama"
+      },
+      {
+        "name": "Yatak",
+        "note": "Yıkama"
+      },
+      {
+        "name": "Kadıköy",
+        "note": "Yerinde servis"
+      },
+      {
+        "name": "İstanbul",
+        "note": "Anadolu yakası"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Kadıköy\nİstanbul",
+    "title": "Hizmet verdiğimiz yerler",
+    "text": "Başlamaya hazır mısınız? Mahallenizi yazın veya",
+    "linkLabel": "tüm bölgeleri görün",
+    "linkHref": "/locations/",
+    "placeholder": "Mahallenizi yazın",
+    "cta": "Ara",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "Vale Halı Yıkama servis aracı ve şehir silueti",
+    "badge": "Hizmet bölgeleri",
+    "intro": "Kadıköy ve çevresine servis veriyoruz. Bölgenizi seçin; oradaki hizmetlerimizi, yol tarifini ve sık sorulan soruları görün.",
+    "areas": "Hizmet alanları",
+    "servicesIn": "{place}'da sunduğumuz hizmetler",
+    "whereWeOffer": "{service} nerede yapılıyor?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifi ve yerel bilgiler",
+    "all": "Tüm bölgeleri görün",
+    "postcode": "Mahallenizi yazın",
+    "search": "Ara",
+    "bandTitle": "Kadıköy'de halı, koltuk, kilim ve yatak yıkama"
+  },
+  "why": {
+    "eyebrow": "NEDEN VALE HALI YIKAMA?",
+    "title": "Halınız için doğru ekip",
+    "items": [
+      {
+        "title": "Haftanın 7 günü",
+        "text": "Pazartesi pazara açığız; aradığınızda yanıt veririz.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Randevuya bağlıyız",
+        "text": "Ekibimiz söz verdiğimiz gün ve saatte kapınızda olur.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Yerinde yıkama",
+        "text": "Koltuk ve yatak yıkaması evinizde yapılır, taşımanız gerekmez.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Net iletişim",
+        "text": "Ne zaman geleceğimizi ve ne yapacağımızı baştan söyleriz.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Halınız yıkanmaya hazır mı?",
+    "text": "Randevu verin; yıkama, kurutma ve teslimi biz hallederiz. Günü siz seçin.",
+    "note": "Kadıköy ve çevresi.",
+    "cta": "RANDEVU ALIN",
+    "badgeTop": "TEK YERDE",
+    "badgeBig": "4",
+    "badgeBottom": "HİZMET",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "Yeni yıkanmış ve serilmiş halılar"
+  },
+  "blog": {
+    "title": "Bakım ipuçları ve haberler",
+    "text": "Halınızı daha uzun süre korumak için pratik ipuçlarımızı okuyun, Vale Halı Yıkama ile güncel kalın.",
+    "cta": "Tüm yazıları görün",
+    "read": "Makaleyi oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz yazı yok."
+  },
+  "finalCta": {
+    "title": "Randevu için buradayız",
+    "text": "Halınızın bakımı için bize güvenebilirsiniz. Şimdi arayın",
+    "textStrong": "size uygun günü belirleyin.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "Vale Halı Yıkama müşteri temsilcisi telefonu yanıtlıyor"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Randevu oluşturun",
+    "intro": "Halınızı anlatın. Telefona haftanın 7 günü bakıyoruz; size uygun gün ve saati birlikte belirliyoruz.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "Mahalle",
+      "service": "Hangi hizmeti istiyorsunuz?",
+      "message": "Biraz daha anlatın",
+      "submit": "İstek gönder",
+      "note": "Bu bilgileri yalnızca randevunuzu planlamak için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "Randevu için formu doldurun"
+      },
+      {
+        "label": "E-posta",
+        "value": "Formdan yazın"
+      },
+      {
+        "label": "Adres",
+        "value": "Kadıköy, İstanbul"
+      },
+      {
+        "label": "Saatler",
+        "value": "Haftanın 7 günü"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Kadıköy'de halı ve döşeme yıkama",
+    "intro": "Kadıköy'de halı, koltuk, kilim ve yatak yıkıyoruz. İşinizi aldığımız gibi, temiz ve düzenli teslim ederiz.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "Vale Halı Yıkama'dan bir yetkili",
+    "values": [
+      {
+        "title": "Tek yer, dört hizmet",
+        "text": "Halı, koltuk, kilim ve yatak yıkama tek çatı altında; ayrı ayrı firmalarla uğraşmazsınız."
+      },
+      {
+        "title": "Başlamadan önce netlik",
+        "text": "Yıkama öncesi halınızın durumunu birlikte değerlendiririz."
+      },
+      {
+        "title": "Temiz, düzenli, saygılı",
+        "text": "Halınızı alırken ve teslim ederken evinizin düzenini koruruz. Çalışma alanını temiz bırakırız."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "4",
+        "text": "Hizmet türü"
+      },
+      {
+        "value": "1",
+        "text": "Tek adres"
+      },
+      {
+        "value": "7",
+        "text": "Haftanın günü"
+      },
+      {
+        "value": "3",
+        "text": "Adımda süreç"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "Halı, koltuk, kilim ve yatak yıkama",
+      "intro": "Dört hizmeti tek yerde sunuyoruz. Hizmeti seçin; kapsamı ve süreci görün."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve güncellemeler",
+      "intro": "Halı ve döşeme bakımı üzerine notlar."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "Vale Halı Yıkama Hakkında",
+      "intro": "Kadıköy'de halı, koltuk, kilim ve yatak yıkama hizmeti."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, e-posta gönderin veya formu doldurun; size dönüş yapalım."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Hizmet veya sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "Kadıköy'de yerel hizmet."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Haberler ve güncellemeler için kaydolun",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "Vale Halı Yıkama\nKadıköy, İstanbul",
+    "columns": [
+      {
+        "title": "Halı Yıkama Hizmetleri",
+        "links": [
+          {
+            "label": "Adresten Halı Alma ve Teslim",
+            "href": "/services/adresten-hali-alma-ve-teslim/"
+          },
+          {
+            "label": "Derin Toz ve Akar Temizliği",
+            "href": "/services/derin-toz-ve-akar-temizligi/"
+          },
+          {
+            "label": "Halı Kurutma ve Teslim",
+            "href": "/services/hali-kurutma-ve-teslim/"
+          },
+          {
+            "label": "Halıda Leke Çıkarma",
+            "href": "/services/halida-leke-cikarma/"
+          },
+          {
+            "label": "Yatak Yıkama",
+            "href": "/services/yatak-yikama/"
+          },
+          {
+            "label": "Halı Saklama ve Depolama",
+            "href": "/services/hali-saklama-ve-depolama/"
+          },
+          {
+            "label": "Kilim Yıkama",
+            "href": "/services/kilim-yikama/"
+          },
+          {
+            "label": "Halı Yıkama",
+            "href": "/services/hali-yikama/"
+          },
+          {
+            "label": "Koltuk Yıkama",
+            "href": "/services/koltuk-yikama/"
+          },
+          {
+            "label": "Halı ve Koltukta Koku Giderme",
+            "href": "/services/hali-ve-koltukta-koku-giderme/"
+          },
+          {
+            "label": "Halı Saçak ve Overlok",
+            "href": "/services/hali-sacak-ve-overlok/"
+          },
+          {
+            "label": "Tüm Hizmetler",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Adresten Halı Alma ve Teslim",
+            "href": "/services/adresten-hali-alma-ve-teslim/"
+          },
+          {
+            "label": "Derin Toz ve Akar Temizliği",
+            "href": "/services/derin-toz-ve-akar-temizligi/"
+          },
+          {
+            "label": "Halı Kurutma ve Teslim",
+            "href": "/services/hali-kurutma-ve-teslim/"
+          },
+          {
+            "label": "Halıda Leke Çıkarma",
+            "href": "/services/halida-leke-cikarma/"
+          },
+          {
+            "label": "Yatak Yıkama",
+            "href": "/services/yatak-yikama/"
+          },
+          {
+            "label": "Halı Saklama ve Depolama",
+            "href": "/services/hali-saklama-ve-depolama/"
+          },
+          {
+            "label": "Kilim Yıkama",
+            "href": "/services/kilim-yikama/"
+          },
+          {
+            "label": "Halı Yıkama",
+            "href": "/services/hali-yikama/"
+          },
+          {
+            "label": "Koltuk Yıkama",
+            "href": "/services/koltuk-yikama/"
+          },
+          {
+            "label": "Halı ve Koltukta Koku Giderme",
+            "href": "/services/hali-ve-koltukta-koku-giderme/"
+          },
+          {
+            "label": "Halı Saçak ve Overlok",
+            "href": "/services/hali-sacak-ve-overlok/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize Ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler",
+            "href": "/blog/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "İletişim",
+            "href": "/contact/"
+          },
+          {
+            "label": "İletişim",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hizmetler",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "Vale Halı Yıkama | Kadıköy, İstanbul",
+    "network": "Bir parçası"
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "text": "Aradığınız sayfa burada değil. Taşınmış veya bağlantı değişmiş olabilir.",
+    "home": "Ana sayfaya geri dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Halınız için sorunuz mu var?",
+      "text": "Halınızı yıkatmadan önce arayın. Durumu birlikte değerlendirelim.",
+      "callLabel": "Halı yıkama için bizi arayın",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Vale Halı Yıkama danışmanı"
+    },
+    "repairs": {
+      "label": "TEMEL HİZMETLER",
+      "cta": "Bir yetkiliyle konuş"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "Kadıköy'de halı, koltuk, kilim ve yatak yıkama. İşinizi tek elden yürütüyoruz.",
+      "label": "KADIKÖY'DE HİZMET",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "Vale Halı Yıkama danışmanı"
+    },
+    "allTrades": {
+      "title": "Tüm yıkama hizmetleri tek yerde",
+      "text": "Dört hizmet, tek yer. İhtiyacınız olanı seçin.",
+      "cta": "Tüm hizmetlerimizi görüntüleyin"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Bir hizmet veya sayfa bulun.",
+    "placeholder": "Hizmetleri ve sayfaları arayın",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Bu aramayla eşleşen bir şey yok. \"Halı\" veya \"koltuk\" gibi bir kelime deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Makale"
+  },
+  "tagline": "Kadıköy'de halı, koltuk, kilim ve yatak yıkama.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde halı yıkama",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "5 üzerinden {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}

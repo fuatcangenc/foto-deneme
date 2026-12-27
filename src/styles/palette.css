@@ -1,0 +1,11 @@
+/* The colours picked when the site was created: #123c40 and #1a7f7a. */
+:root:root {
+  --navy: #123c40;
+  --navy-deep: #0f3134;
+  --indigo: #36595d;
+  --brand: #1a7f7a;
+  --brand-dark: #156864;
+  --mist: #eef1f2;
+  --mist-deep: #e7ecec;
+  --hairline: #d9e0e0;
+}

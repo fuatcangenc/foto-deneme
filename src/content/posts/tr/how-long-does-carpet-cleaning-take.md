@@ -13,12 +13,12 @@ Halı yıkama kaç gün sürer sorusunun kısa cevabı: adresten alınan halı g
 
 Halının eve dönüşü dört adımdan geçer: adresten alma, yıkama, kurutma ve teslim. Adımlar sırayla ilerler. Her adımın süresi halının kendisine bağlı olduğu için tek bir sabit gün sayısı vermek doğru olmaz; teslim günü halının kalınlığına göre önceden bildirilir.
 
-| **Adım** | **Ne kadar sürer** |
-| --- | --- |
-| Adresten alma | Randevuyla yapılır; randevu saatine göre değişir |
-| Yıkama | Toz alma, derin yıkama ve leke çıkarma; halının türüne göre değişir |
-| Kurutma | Halının kalınlığına ve dokusuna göre değişir |
-| Teslim | Kuruluk kontrolünden sonra randevuyla kapıya getirilir |
+| **Adım** | **Ne kadar sürer** |  |
+| --- | --- | --- |
+| Adresten alma | Randevuyla yapılır; randevu saatine göre değişir |  |
+| Yıkama | Toz alma, derin yıkama ve leke çıkarma; halının türüne göre değişir |  |
+| Kurutma | Halının kalınlığına ve dokusuna göre değişir |  |
+| Teslim | Kuruluk kontrolünden sonra randevuyla kapıya getirilir |  |
 
 Tablodaki süreler halıya göre değişir; hiçbir adım için her halıda geçerli sabit bir saat ya da gün yoktur.
 
